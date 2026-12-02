@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.1
+
+Documentation only; no change in behavior.
+
+- The README gives the repository URL for cloning or downloading.
+- The README's link to the command-line tool now points to its repository (the old relative link did not resolve on GitHub).
+- The README says to open an issue for questions, bugs and requests.
+
 ## v0.2.0
 
 New home for releases.

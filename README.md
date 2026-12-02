@@ -16,6 +16,15 @@ Functionally equivalent to `generate-connector-cli` but driven by a web form: en
 
 ## Quick Start
 
+### Get the code
+
+```bash
+git clone https://github.com/DXNETOPS-FieldDev/generate-connector-gui.git
+cd generate-connector-gui
+```
+
+Or download the repository as a zip from https://github.com/DXNETOPS-FieldDev/generate-connector-gui and unzip it. Run the commands below from that directory.
+
 ### Docker
 
 ```bash
@@ -268,7 +277,7 @@ The tool never POSTs or PUTs to AppNeta — it generates JSON only. Submit paylo
 
 ## CLI Companion
 
-The GUI generates connector JSON interactively. For workflows that go beyond one-off generation, use the CLI (`generate-connector-cli/`):
+The GUI generates connector JSON interactively. For workflows that go beyond one-off generation, use the [CLI](https://github.com/DXNETOPS-FieldDev/generate-connector-cli):
 
 | Need | Use |
 |---|---|
@@ -281,8 +290,14 @@ The GUI generates connector JSON interactively. For workflows that go beyond one
 
 ---
 
+## Questions and Issues
+
+Found a bug, or have a question or a request? [Open an issue](https://github.com/DXNETOPS-FieldDev/generate-connector-gui/issues). Do not post API keys, tokens or customer data in an issue.
+
+---
+
 ## See Also
 
-- [`../generate-connector-cli/README.md`](../generate-connector-cli/README.md) — CLI equivalent (stdlib-only Python, no container required)
+- [generate-connector-cli](https://github.com/DXNETOPS-FieldDev/generate-connector-cli) — CLI equivalent (stdlib-only Python, no container required)
 - [AppNeta alarm connectors — TechDocs](https://techdocs.broadcom.com/us/en/ca-enterprise-software/it-operations-management/appneta/GA/alarms-set-up/alarms-connectors.html)
 - [AppNeta REST API v4 reference](https://techdocs.broadcom.com/us/en/ca-enterprise-software/it-operations-management/appneta/GA/integrate/api/api-v4.html)
