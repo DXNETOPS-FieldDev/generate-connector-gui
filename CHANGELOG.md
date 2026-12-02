@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.3.0
+
+Container now built on Red Hat UBI 9.
+
+- The image is based on the Red Hat Universal Base Image 9 (Python 3.11), pinned by digest. It runs as a
+  non-root user and works under OpenShift's arbitrary-user model.
+- Python dependencies are now bundled in the repository (`wheels/`) and installed with hash verification, so
+  building the image downloads no Python packages. The first build still pulls the base image from
+  `registry.access.redhat.com`.
+- No change in behavior.
+
 ## v0.2.1
 
 Documentation only; no change in behavior.

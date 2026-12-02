@@ -9,6 +9,7 @@ Functionally equivalent to `generate-connector-cli` but driven by a web form: en
 ## Requirements
 
 - Docker or Podman
+- Network access to `registry.access.redhat.com` for the first build (it pulls the Red Hat UBI 9 Python base image). All Python dependencies are included in the repository, so nothing else is downloaded.
 - Network access to your AppNeta NIS (for API calls proxied through the container)
 - A read-only AppNeta API key scoped to the target organization(s)
 
@@ -270,9 +271,10 @@ The tool never POSTs or PUTs to AppNeta — it generates JSON only. Submit paylo
 | `templates/connector.html` | Single-page UI (~2300 lines) |
 | `templates/base.html` | Navbar and page shell |
 | `static/` | Static assets (favicon) |
-| `Dockerfile` | Build config — python:3.11-slim base, gunicorn WSGI |
+| `Dockerfile` | Build config — digest-pinned Red Hat UBI 9 Python 3.11 base, offline hash-verified install from `wheels/`, gunicorn WSGI |
 | `docker-compose.yml` | Single-service compose for local dev and SE deployment |
-| `requirements.txt` | flask, gunicorn — only two external deps |
+| `requirements.in` / `requirements.txt` | Direct deps (flask, gunicorn) / full hash-pinned lock |
+| `wheels/` | Vendored dependency wheels (CPython 3.11, linux amd64 + arm64) so the image builds without network access |
 | `test/` | Unit tests — run with `python3 -m pytest test/` (install `flask` and `pytest` first) |
 
 ## CLI Companion
